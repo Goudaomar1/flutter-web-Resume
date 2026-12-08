@@ -1,0 +1,26 @@
+name: flutter_cv
+description: "Omar Mahmoud Gouda — Flutter Developer CV, built with Flutter for the web."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  # Generates the "Save as PDF" résumé (A4, 2 pages) on the fly — pure Dart, no platform plugin.
+  pdf: ^3.13.1
+  # Typed access to the browser window (hash routes, localStorage, downloads, external links).
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/
