@@ -10,6 +10,9 @@ abstract class CvPlatform {
 
   static CvPlatform get instance => _instance ??= impl.createPlatform();
 
+  /// Test hook: replace (or reset, with `null`) the platform instance.
+  static void setInstanceForTesting(CvPlatform? platform) => _instance = platform;
+
   /// True on the web build.
   bool get isWeb;
 

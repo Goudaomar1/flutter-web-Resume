@@ -4,7 +4,6 @@ import 'cv_data.dart';
 /// tabs `#home #work #skills #contact`, pushed pages `#about #experience
 /// `#education`, and case studies `#elme #aura #salaty #market`.
 class CvRoute {
-  CvRoute._();
 
   static const tabs = ['home', 'work', 'skills', 'contact'];
 
@@ -41,7 +40,7 @@ class CvRoute {
   }
 
   /// Accepts anything the engine or the browser may hand us: `#salaty`,
-  /// `salaty`, `/flutter-cv/#salaty` or a bare path segment.
+  /// `salaty`, `/flutter-web-Resume/#salaty` or a bare path segment.
   static String fromLocation(String location) {
     final uri = Uri.tryParse(location);
     if (uri != null && uri.hasFragment) return parse(uri.fragment);

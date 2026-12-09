@@ -121,7 +121,7 @@ class ContactPage extends StatelessWidget {
                   InfoTile(
                     icon: Icons.language_rounded,
                     title: 'HTML version of this CV',
-                    subtitle: 'goudaomar1.github.io',
+                    subtitle: 'goudaomar1.github.io/HTML-mobile-style-Resume/',
                     onTap: () => openExternal(context, url: Cv.htmlCv, title: 'HTML CV'),
                   ),
                 ],

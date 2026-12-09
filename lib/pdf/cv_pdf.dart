@@ -10,7 +10,6 @@ import '../cv_data.dart';
 /// version's print sheet (page 1 — header, profile, skills, NTG Clarity entry
 /// + Elme; page 2 — Aura, Salaty, freelance, web project, education).
 class CvPdf {
-  CvPdf._();
 
   static const filename = 'Omar_Mahmoud_Gouda_Flutter_Developer_CV.pdf';
   static const defaultAccentHex = '#0A84FF';

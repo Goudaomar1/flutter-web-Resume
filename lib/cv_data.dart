@@ -1,5 +1,6 @@
 /// Everything shown in the app lives here — edit this file to update the CV.
-/// Mirrors the `CV` object in the HTML version (goudaomar1.github.io).
+/// Mirrors the `CV` object in the mobile-style HTML version
+/// (https://goudaomar1.github.io/HTML-mobile-style-Resume/).
 library;
 
 import 'package:material_ui/material_ui.dart' show IconData, Icons;
@@ -125,7 +126,6 @@ class CvStat {
 }
 
 class Cv {
-  Cv._();
 
   static const name = 'Omar Mahmoud Gouda';
   static const shortName = 'Omar Gouda';
@@ -142,7 +142,7 @@ class Cv {
   static const phoneRaw = '+201150048765';
   static const email = 'goudaomar1@gmail.com';
   static const github = 'https://github.com/Goudaomar1';
-  static const htmlCv = 'https://goudaomar1.github.io/';
+  static const htmlCv = 'https://goudaomar1.github.io/HTML-mobile-style-Resume/';
   static const badgeVerify =
       'https://academy.claude.com/verify/a27341aee003a8275c82f18669bfb53e';
   static const marketRepo = 'https://github.com/Goudaomar1/Omar-user--market';

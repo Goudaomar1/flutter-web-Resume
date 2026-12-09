@@ -145,7 +145,7 @@ class _PaletteDialogState extends State<_PaletteDialog> {
       _PaletteItem(
         icon: Icons.language_rounded,
         label: 'HTML version of this CV',
-        hint: 'goudaomar1.github.io',
+        hint: 'goudaomar1.github.io/HTML-mobile-style-Resume/',
         keywords: 'website web',
         onTap: (ctx) => openExternal(ctx, url: Cv.htmlCv, title: 'HTML CV'),
       ),

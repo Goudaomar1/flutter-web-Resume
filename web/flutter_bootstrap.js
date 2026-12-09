@@ -4,6 +4,9 @@
 // Custom bootstrap: start Flutter, then fade the loading indicator out once
 // the app has painted its first frame.
 _flutter.loader.load({
+  // Serve Flutter's CanvasKit from this app instead of blocking startup on
+  // https://www.gstatic.com. The Flutter web build bundles these assets.
+  config: { canvasKitBaseUrl: 'canvaskit' },
   onEntrypointLoaded: async function (engineInitializer) {
     const appRunner = await engineInitializer.initializeEngine();
     await appRunner.runApp();
