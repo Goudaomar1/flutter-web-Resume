@@ -12,15 +12,6 @@ ThemeData buildTheme(Color seed, Brightness brightness) {
   );
   final radius = BorderRadius.circular(22);
   return base.copyWith(
-    pageTransitionsTheme: const PageTransitionsTheme(
-      _builders: {
-        TargetPlatform.android: FadeForwardsPageTransitionsBuilder(),
-        TargetPlatform.iOS: FadeForwardsPageTransitionsBuilder(),
-        TargetPlatform.macOS: FadeForwardsPageTransitionsBuilder(),
-        TargetPlatform.windows: FadeForwardsPageTransitionsBuilder(),
-        TargetPlatform.linux: FadeForwardsPageTransitionsBuilder(),
-      },
-    ),
     appBarTheme: AppBarTheme(
       backgroundColor: dark ? const Color(0xFF0B0F16) : const Color(0xFFEEF1F6),
       surfaceTintColor: Colors.transparent,
